@@ -9,7 +9,7 @@
 
 - **Commit-reveal seeds.** The server publishes a SHA-256 hash of its secret seed *before* any bet and reveals the seed afterwards, so it can't change results after the fact.
 - **Player-side verification.** `verifyBet()` replays any bet from the revealed seed and flags a swapped seed or a tampered outcome.
-- **Exact house edge.** Every game returns `1 − edge` of the stake on average. The test suite checks this over 200,000 simulated bets per game.
+- **Exact house edge.** Every game returns `1 − edge` of the stake on average. The test suite checks this by simulating up to 200,000 bets per game.
 - **Responsible gaming.** Max bet, session and daily loss limits, bet count limits and cool-off periods are enforced *before* a bet is played.
 - **Zero runtime dependencies.** It uses only `node:crypto`. TypeScript, ESM, Node 18+.
 
