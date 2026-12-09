@@ -1,0 +1,47 @@
+{
+  "name": "provably-fair-games",
+  "version": "0.1.0",
+  "description": "Provably fair Dice, Crash and Mines in TypeScript: commit-reveal seeds, player-side verification, exact house edge and responsible-gaming limits.",
+  "type": "module",
+  "main": "./dist/src/index.js",
+  "types": "./dist/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/src/index.d.ts",
+      "import": "./dist/src/index.js"
+    }
+  },
+  "files": [
+    "dist/src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "prepare": "tsc -p tsconfig.json",
+    "test": "npm run build && node --test dist/test/*.test.js",
+    "demo": "npm run build && node dist/examples/demo.js"
+  },
+  "keywords": [
+    "provably-fair",
+    "igaming",
+    "dice",
+    "crash",
+    "mines",
+    "hmac",
+    "commit-reveal",
+    "responsible-gaming",
+    "typescript"
+  ],
+  "author": "Faheem Ahmed (https://faheemahmed210.github.io)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/FaheemAhmed210/provably-fair-games.git"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "typescript": "^5.7.2"
+  }
+}
